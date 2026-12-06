@@ -266,6 +266,21 @@
           "https://github.com/MuhammadSyauqiMurtadlo/pmii-organizational-information-system.git",
         demo: "[LIVE DEMO URL]",
       },
+      "project-6": {
+        title: "AI Helpdesk",
+        description:
+          "Users can create tickets, track their status, and reply. Admins manage the ticket dashboard and status workflow, and can use AI-generated reply suggestions. AI automatically categorizes tickets, determines priority, and summarizes long tickets. This project demonstrates practical CRUD operations, relational data, and status workflows, with AI features that support real helpdesk operations.",
+        tags: [
+          "React JS",
+          "TypeScript",
+          "Node JS",
+          "Express JS",
+          "PostgreSQL",
+        ],
+        github:
+          "https://github.com/MuhammadSyauqiMurtadlo/ai-helpdesk.git",
+        demo: null,
+      },
     };
 
     const overlay = document.getElementById("modal-overlay");
@@ -501,7 +516,11 @@
           ${data.tags.map((tag) => `<li>${tag}</li>`).join("")}
         </ul>
         <div class="project-card__actions">
-          <a class="btn btn--sm btn--primary" href="${data.demo}" target="_blank" rel="noopener noreferrer">Lihat demo</a>
+          ${
+            data.demo
+              ? `<a class="btn btn--sm btn--primary" href="${data.demo}" target="_blank" rel="noopener noreferrer">Lihat demo</a>`
+              : ""
+          }
           <a class="btn btn--sm btn--ghost" href="${data.github}" target="_blank" rel="noopener noreferrer">Kode sumber</a>
         </div>
       `;

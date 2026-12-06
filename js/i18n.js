@@ -129,6 +129,15 @@
       "Web-based hall reservation system built during my internship to manage booking requests, approval workflows, schedules, and usage history for the office's operations.",
       "Sistem reservasi aula berbasis web yang dibuat selama magang untuk mengelola permintaan pemesanan, alur persetujuan, jadwal, dan riwayat penggunaan untuk operasional kantor.",
     ],
+    ["AI Helpdesk", "AI Helpdesk"],
+    [
+      "Helpdesk for managing tickets with AI-powered categorization, priority setting, summarization, and reply suggestions.",
+      "Helpdesk untuk mengelola tiket dengan bantuan AI dalam kategorisasi, penentuan prioritas, peringkasan, dan saran balasan.",
+    ],
+    [
+      "Users can create tickets, track their status, and reply. Admins manage the ticket dashboard and status workflow, and can use AI-generated reply suggestions. AI automatically categorizes tickets, determines priority, and summarizes long tickets. This project demonstrates practical CRUD operations, relational data, and status workflows, with AI features that support real helpdesk operations.",
+      "Pengguna dapat membuat tiket, memantau status, dan membalas. Admin mengelola dashboard serta alur status tiket, dan dapat menggunakan saran balasan dari AI. AI secara otomatis mengategorikan tiket, menentukan prioritas, dan merangkum tiket panjang. Proyek ini menunjukkan penerapan CRUD, relasi data, dan alur status yang umum digunakan, dengan fitur AI yang berguna dalam operasional helpdesk.",
+    ],
     [
       "Organizational experiences that developed my leadership, coordination, communication, and teamwork skills through various student activities.",
       "Pengalaman organisasi yang mengembangkan kemampuan kepemimpinan, koordinasi, komunikasi, dan kerja sama tim melalui berbagai kegiatan kemahasiswaan.",
@@ -256,6 +265,7 @@
   const imageAltTranslations = [
     ["Foto profil [YOUR NAME]", "Profile photo [YOUR NAME]"],
     ["Tangkapan layar [PROJECT TITLE]", "Screenshot [PROJECT TITLE]"],
+    ["Dashboard aplikasi AI Helpdesk", "AI Helpdesk application dashboard"],
     ["Sertifikat [CERTIFICATE NAME]", "Certificate [CERTIFICATE NAME]"],
     [
       "Statistik kontribusi GitHub [YOUR NAME]",
