@@ -460,6 +460,20 @@
             image: "/img/sertifikat/all-sertifikat/ibm-04.jpg",
             url: "",
           },
+          {
+            name: "Mastering the Art of Prompting",
+            issuer: "IBM SkillsBuild",
+            year: "2026",
+            image: "/img/sertifikat/all-sertifikat/ibm-05.jpg",
+            url: "",
+          },
+          {
+            name: "Turn Ideas Into Prototypes With Vibe Coding",
+            issuer: "IBM SkillsBuild",
+            year: "2026",
+            image: "/img/sertifikat/all-sertifikat/ibm-06.jpg",
+            url: "",
+          },
         ];
 
         body.innerHTML = `
