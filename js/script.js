@@ -474,6 +474,20 @@
             image: "/img/sertifikat/all-sertifikat/ibm-06.jpg",
             url: "",
           },
+          {
+            name: "Introduction to Generative AI",
+            issuer: "IBM SkillsBuild",
+            year: "2026",
+            image: "/img/sertifikat/all-sertifikat/ibm-07.jpg",
+            url: "",
+          },
+          {
+            name: "AI Ethics",
+            issuer: "IBM SkillsBuild",
+            year: "2026",
+            image: "/img/sertifikat/all-sertifikat/ibm-08.jpg",
+            url: "",
+          },
         ];
 
         body.innerHTML = `
